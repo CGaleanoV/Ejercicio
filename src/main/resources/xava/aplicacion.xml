@@ -1,0 +1,44 @@
+<?xml version = "1.0" encoding = "ISO-8859-1"?>
+
+<!DOCTYPE aplicacion SYSTEM "dtds/aplicacion.dtd">
+
+<aplicacion nombre="uam_fia"> 
+	
+	<!--
+	A default module is assumed for each
+	controller in <modulo-defecto/>
+	-->
+	<modulo-defecto>
+		<controlador nombre="Typical"/>
+	</modulo-defecto>
+	
+	<!--
+	We can define additional modules, for example:
+	<modulo nombre="ProfesorSoloLectura">
+		<modelo nombre="Profesor"/>
+		<controlador nombre="Print"/>
+	</modulo>
+	-->
+
+	<!-- Application modules -->
+	<modulo nombre="Factura">
+		<modelo nombre="Factura"/>
+		<controlador nombre="Typical"/>
+	</modulo>
+
+	<modulo nombre="Categoria">
+		<modelo nombre="Categoria"/>
+		<controlador nombre="Typical"/>
+	</modulo>
+
+	<modulo nombre="Producto">
+		<modelo nombre="Producto"/>
+		<controlador nombre="Typical"/>
+	</modulo>
+
+	<modulo nombre="Cliente">
+		<modelo nombre="Cliente"/>
+		<controlador nombre="Typical"/>
+	</modulo>
+
+</aplicacion>
